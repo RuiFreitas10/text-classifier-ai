@@ -1,0 +1,15 @@
+# Ambiente Virtual (MUITO IMPORTANTE)
+.venv/
+venv/
+env/
+
+# Python Cache (Lixo)
+__pycache__/
+*.py[cod]
+
+# Ficheiros de Dados (Opcional: se o dataset for gigante, não se sobe)
+# Como o teu é pequeno, podes deixar comentado ou subir.
+# data/
+
+# Ficheiros do Sistema
+.DS_Store
